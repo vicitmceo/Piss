@@ -1,0 +1,197 @@
+0x1422E6394 (sub_1422E6394): C2: block received
+0x1422E6984 (sub_1422E6984): A c c e p t :   t e x t / h t m l , a p p l i c a t i o n / x h t m l + x m l , a p p l i c a t i o n / x m l ; q = 0 . 9 , * / * ; q = 0 . 8 
+0x1422E6C50 (sub_1422E6C50): ENC domain: key derivation failed
+0x1422E6DEC (sub_1422E6DEC): azure
+0x1422E6F88 (sub_1422E6F88): Dead drop: %s -> %s
+0x1422E70A0 (sub_1422E70A0): http://
+0x1422E7684 (sub_1422E7684): S H A 2 5 6
+0x1422E7D0C (sub_1422E7D0C): cmd.exe /c rmdir /s /q "%s"
+0x1422E7E98 (sub_1422E7E98): GetFileSize
+0x1422E8220 (sub_1422E8220): rstrtmgr.dll
+0x1422E82B4 (sub_1422E82B4): Rstrtmgr.dll
+0x1422E845C (sub_1422E845C): RmGetList
+0x1422E8574 (sub_1422E8574): thread_count
+0x1422E8608 (sub_1422E8608): RmEndSession
+0x1422E8824 (sub_1422E8824): "%s" --no-first-run --disable-extensions --headless --disable-logging --log-level=3 --user-data-dir="%s" about:blank
+0x1422E8A44 (sub_1422E8A44): grabber_size_max
+0x1422E9358 (sub_1422E9358): qtf17aun8g
+0x1422E95E4 (sub_1422E95E4): file_data
+0x1422E9884 (sub_1422E9884): --puiyxdrpf9
+0x1422E9B74 (sub_1422E9B74): VMware
+0x1422E9F10 (sub_1422E9F10): TCGTCG
+0x1422EA028 (sub_1422EA028): QEMU/TCG
+0x1422EA418 (sub_1422EA418): SOFTWARE\Oracle\VirtualBox Guest Additions
+0x1422EA530 (sub_1422EA530): %s=%s
+0x1422EA730 (sub_1422EA730): SYSTEM\ControlSet001\Services\VBoxVideo
+0x1422EA930 (sub_1422EA930): SYSTEM\ControlSet001\Services\VirtIO-FS Service
+0x1422EADBC (sub_1422EADBC): reg_keys
+0x1422EAF54 (sub_1422EAF54): SystemBiosVersion
+0x1422EAFE8 (sub_1422EAFE8): VBOX
+0x1422EB294 (sub_1422EB294): HARDWARE\Description\System\BIOS
+0x1422EB6DC (sub_1422EB6DC): Identifier
+0x1422EB960 (sub_1422EB960): vmmouse.sys
+0x1422EBCB0 (sub_1422EBCB0): vmrawdsk.sys
+0x1422EBE2C (sub_1422EBE2C): vmnetuserif.sys
+0x1422EBEC0 (sub_1422EBEC0): vmnetadapter.sys
+0x1422EBFD0 (sub_1422EBFD0): vmusbmouse.sys
+0x1422EC064 (sub_1422EC064): vmkdb.sys
+0x1422EC1D4 (sub_1422EC1D4): browsers_name
+0x1422EC308 (sub_1422EC308): VBoxVideo.sys
+0x1422EC72C (sub_1422EC72C): vioscsi.sys
+0x1422EC98C (sub_1422EC98C): drivers
+0x1422ECA20 (sub_1422ECA20):   [драйверы]    ошибка — %s
+0x1422ECD2C (sub_1422ECD2C): user32.dll
+0x1422ED110 (sub_1422ED110): iphlpapi.dll
+0x1422ED330 (sub_1422ED330):   [mac]         OK
+0x1422ED848 (sub_1422ED848): \\.\VBoxGuest
+0x1422ED9E4 (sub_1422ED9E4): type
+0x1422EDB1C (sub_1422EDB1C): \\.\HGFS
+0x1422EDCB4 (sub_1422EDCB4): devices
+0x1422EE3AC (sub_1422EE3AC): VBoxTrayToolWndClass
+0x1422EE498 (sub_1422EE498):   [windows]     FAIL — VBoxTray window
+0x1422EE634 (sub_1422EE634): VBoxTray window
+0x1422EE72C (sub_1422EE72C):   [windows]     FAIL — Wine
+0x1422EE7C0 (sub_1422EE7C0): Wine
+0x1422EE8D8 (sub_1422EE8D8): Sleep patched
+0x1422EE9F0 (sub_1422EE9F0): vboxdisp.dll
+0x1422EEA84 (sub_1422EEA84): vboxhook.dll
+0x1422EEB9C (sub_1422EEB9C): Browser List
+0x1422EECC0 (sub_1422EECC0): vboxservice.exe
+0x1422EF620 (sub_1422EF620): v m t o o l s d
+0x1422EFA6C (sub_1422EFA6C): v m a c t h l p
+0x1422EFAF8 (sub_1422EFAF8): v b o x s e r v i c e . e x e
+0x1422EFD00 (sub_1422EFD00): v b o x t r a y
+0x1422EFD8C (sub_1422EFD8C): q e m u - g a . e x e
+0x1422EFF08 (sub_1422EFF08): v d a g e n t
+0x1422F012C (sub_1422F012C): x 6 4 d b g . e x e
+0x1422F01C0 (sub_1422F01C0): maxSize
+0x1422F0254 (sub_1422F0254): x 3 2 d b g . e x e
+0x1422F0534 (sub_1422F0534): i d a q 6 4 . e x e
+0x1422F05C8 (sub_1422F05C8): i d a w . e x e
+0x1422F0DC0 (sub_1422F0DC0): d u m p c a p . e x e
+0x1422F1038 (sub_1422F1038): h t t p a n a l y z e r v 7 . e x e
+0x1422F11D8 (sub_1422F11D8): s y s a n a l y z e r . e x e
+0x1422F126C (sub_1422F126C): h o o k e x p l o r e r . e x e
+0x1422F1408 (sub_1422F1408): plugin_name
+0x1422F16AC (sub_1422F16AC): j o e b o x c o n t r o l . e x e
+0x1422F1894 (sub_1422F1894): spoof-parent
+0x1422F19AC (sub_1422F19AC): path
+0x1422F1CCC (sub_1422F1CCC): AV: ESET
+0x1422F1DCC (sub_1422F1DCC): AV: Kaspersky
+0x1422F1FA4 (sub_1422F1FA4): mask
+0x1422F26B0 (sub_1422F26B0): e g u i . e x e
+0x1422F2828 (sub_1422F2828): T M B M S R V . e x e
+0x1422F28BC (sub_1422F28BC): T m L i s t e n . e x e
+0x1422F29D4 (sub_1422F29D4): T m C C S F . e x e
+0x1422F30B4 (sub_1422F30B4): d w e n g i n e . e x e
+0x1422F358C (sub_1422F358C): a s w A
+0x1422F3E48 (sub_1422F3E48): %6d KB
+0x1422F431C (sub_1422F431C): NtSetInformationFile
+0x1422F4434 (sub_1422F4434): NtAllocateVirtualMemory
+0x1422F452C (sub_1422F452C): Grabber Rules
+0x1422F48F8 (sub_1422F48F8): NtTerminateProcess
+0x1422F4B9C (sub_1422F4B9C): Chromium Plugins
+0x1422F4FB4 (sub_1422F4FB4): NtDuplicateObject
+0x1422F50A8 (sub_1422F50A8): NtQueryInformationWorkerFactory
+0x1422F5314 (sub_1422F5314): NtQueryValueKey
+0x1422F54B0 (sub_1422F54B0): desktop.ini
+0x1422F5544 (sub_1422F5544): SKIP %s [read failed]
+0x1422F595C (sub_1422F595C): Uploaded %lu/%lu files
+0x1422F59F0 (sub_1422F59F0): .azure
+0x1422F5CB8 (sub_1422F5CB8):   %s: done
+0x1422F5DD0 (sub_1422F5DD0): msal_token_cache.json
+0x1422F5F28 (sub_1422F5F28): TokenCache.dat
+0x1422F61BC (sub_1422F61BC): Login Data For Account
+0x1422F63B0 (sub_1422F63B0): cookies.db
+0x1422F6444 (sub_1422F6444): History
+0x1422F64D8 (sub_1422F64D8): history.db
+0x1422F685C (sub_1422F685C): Crypto
+0x1422F6AD4 (sub_1422F6AD4):     %s [%s]
+0x1422F6F54 (sub_1422F6F54):   [files_copy] total: %d files, %d browsers
+0x1422F71EC (sub_1422F71EC):   [files_copy] queued: %d files (%s)
+0x1422F7280 (sub_1422F7280):   [files_copy] queued: %d files
+0x1422F7470 (sub_1422F7470): SeDebugPrivilege
+0x1422F7604 (sub_1422F7604):   [keys] NtTerminateProcess not found
+0x1422F771C (sub_1422F771C):   [keys] NtOpenThread not found
+0x1422F7AFC (sub_1422F7AFC):   не удалось запустить
+0x1422F7FB0 (sub_1422F7FB0): %s  v20: перезапуск браузера...%s
+0x1422F80C8 (sub_1422F80C8): %s  v20: паттерн не найден после перезапуска (попытка %d)%s
+0x1422F81E0 (sub_1422F81E0):   v20: ключ извлечён после перезапуска (pid %lu)
+0x1422F837C (sub_1422F837C):   [keys] resolve_ntdll failed
+0x1422F8410 (sub_1422F8410): crypt32.dll
+0x1422F8914 (sub_1422F8914):   %s[v10]%s %d bytes: %s
+0x1422F8C18 (sub_1422F8C18):   [v20] skipped (process not found)
+0x1422F8CAC (sub_1422F8CAC):   браузеров найдено: %d
+0x1422F8E60 (sub_1422F8E60): Local State
+0x1422F8EF4 (sub_1422F8EF4): %s Stable
+0x1422F8F88 (sub_1422F8F88):   exe: %s (c2 path)
+0x1422F9410 (sub_1422F9410):   v20: scan %lu regions, %lu threads
+0x1422F94A4 (sub_1422F94A4):   v20: early stop (score >= 3, poll %d)
+0x1422F9724 (sub_1422F9724): LOCK
+0x1422F983C (sub_1422F983C): .tmp
+0x1422F9A00 (sub_1422F9A00): Local Extension Settings
+0x1422F9B18 (sub_1422F9B18): IndexedDB
+0x1422F9BAC (sub_1422F9BAC): Wallets
+0x1422F9CA4 (sub_1422F9CA4): Plugins
+0x1422F9EC4 (sub_1422F9EC4): prefs.js
+0x1422F9FB8 (sub_1422F9FB8): %s: %d
+0x1422FAA40 (sub_1422FAA40): Host
+0x1422FABB8 (sub_1422FABB8): <Pass encoding="base64">
+0x1422FB144 (sub_1422FB144): Soft: WinSCP
+0x1422FB39C (sub_1422FB39C): S o f t w a r e \ M a r t i n   P r i k r y l \ W i n S C P   2 \ S e s s i o n s
+0x1422FB430 (sub_1422FB430): H o s t N a m e
+0x1422FB4BC (sub_1422FB4BC): U s e r N a m e
+0x1422FB548 (sub_1422FB548): P a s s w o r d
+0x1422FBED0 (sub_1422FBED0): C:\Program Files
+0x1422FC18C (sub_1422FC18C): %DRIVE_REMOVABLE%
+0x1422FC36C (sub_1422FC36C): %d.%d MB
+0x1422FC3FC (sub_1422FC3FC): bcrypt.dll
+0x1422FC514 (sub_1422FC514):   Grabber: %d файлов, %s (%s)
+0x1422FC974 (sub_1422FC974): advapi32.dll
+0x1422FCA8C (sub_1422FCA8C):   Loader: CreateProcessA not resolved
+0x1422FCBF0 (sub_1422FCBF0): powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -NoProfile -File "%s"
+0x1422FCD20 (sub_1422FCD20):   Loader: launched %s (PID %lu)
+0x1422FCF40 (sub_1422FCF40): A E S
+0x1422FD084 (sub_1422FD084): Loader
+0x1422FD118 (sub_1422FD118): Loader: %d/%d tasks done
+0x1422FD39C (sub_1422FD39C): DISPLAY
+0x1422FD5BC (sub_1422FD5BC):   [social] steam...
+0x1422FD738 (sub_1422FD738):   [social] telegram web...
+0x1422FD7CC (sub_1422FD7CC):   [social] cursor...
+0x1422FD9EC (sub_1422FD9EC): encrypted_key
+0x1422FDC90 (sub_1422FDC90): "sub":"
+0x1422FDF4C (sub_1422FDF4C): %02X
+0x1422FE404 (sub_1422FE404):   [discord] Firefox: %s — %d токен
+0x1422FE720 (sub_1422FE720):   Discord: BCrypt unavailable
+0x1422FE920 (sub_1422FE920): config
+0x1422FEA38 (sub_1422FEA38): AccountName
+0x1422FEDF4 (sub_1422FEDF4): NtQueryVirtualMemory
+0x1422FF078 (sub_1422FF078): Soft\Steam\steam_tokens.txt
+0x1422FF3E4 (sub_1422FF3E4):   Steam: %d
+0x1422FF514 (sub_1422FF514): S o f t w a r e \ V a l v e \ S t e a m
+0x1422FFA10 (sub_1422FFA10): key_datas
+0x1422FFAA4 (sub_1422FFAA4): settingss
+0x1422FFC64 (sub_1422FFC64): account2
+0x1423000D4 (sub_1423000D4): account9
+0x1423001E8 (sub_1423001E8): https://web.telegram.org
+0x14230027C (sub_14230027C): account%d
+0x1423007A8 (sub_1423007A8): %02x
+0x142300944 (sub_142300944): Windows 10
+0x142300C94 (sub_142300C94): %s %s (Build %s)
+0x142300D94 (sub_142300D94): Windows 11 (Build %lu)
+0x14230105C (sub_14230105C): HARDWARE\DESCRIPTION\System\CentralProcessor\0
+0x1423010F0 (sub_1423010F0): ProcessorNameString
+0x14230128C (sub_14230128C): %lu MB
+0x142301320 (sub_142301320): SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}
+0x1423019B4 (sub_1423019B4): HWID: %s
+0x142301C44 (sub_142301C44): MD5: %s
+0x142301D38 (sub_142301D38): Work Dir: In memory
+0x142301DCC (sub_142301DCC): Windows: %s
+0x1423022E0 (sub_1423022E0): Local Time: %s
+0x14230256C (sub_14230256C): Kaspersky
+0x1423026B4 (sub_1423026B4): --
+0x142302748 (sub_142302748): Bitdefender
+0x1423028BC (sub_1423028BC): Dr.Web
+0x1423029B4 (sub_1423029B4):   antivirus: %s
+0x142302D10 (sub_142302D10):   cores: %s threads
+0x142302E14 (sub_142302E14):   ram: %s
